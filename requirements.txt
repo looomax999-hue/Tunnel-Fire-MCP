@@ -1,0 +1,3 @@
+mcp==1.30.0
+fdsreader==1.14.0
+numpy==2.6.0
